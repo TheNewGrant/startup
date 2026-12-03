@@ -1,0 +1,444 @@
+{
+    "clothing-color": {
+        "name": "%s article of clothing",
+        "description": "The speaker is wearing %f clothes",
+        "variants": [
+            "red",
+            "orange",
+            "yellow",
+            "green",
+            "blue",
+            "purple",
+            "pink",
+            "black",
+            "white",
+            "brown"
+        ],
+        "difficulty": "easy",
+        "always-repeatable": true,
+        "icons": [
+            "red-circle",
+            "orange-circle",
+            "yellow-circle",
+            "green-circle",
+            "blue-circle",
+            "purple-circle",
+            "pink-heart",
+            "black-circle",
+            "white-circle",
+            "brown-circle"
+        ]
+    },
+    "tie-color": {
+        "name": "%s tie",
+        "description": "The speaker is wearing a %f tie",
+        "variants": [
+            "red",
+            "orange",
+            "yellow",
+            "green",
+            "blue",
+            "purple",
+            "pink",
+            "black",
+            "white",
+            "brown",
+            "patterned",
+            "solid-color",
+            "floral"
+        ],
+        "difficulty": "easy",
+        "always-repeatable": true,
+        "icons": [
+            "red-circle",
+            "orange-circle",
+            "yellow-circle",
+            "green-circle",
+            "blue-circle",
+            "purple-circle",
+            "pink-heart",
+            "black-circle",
+            "white-circle",
+            "brown-circle",
+            "necktie",
+            "necktie",
+            "blossom"
+        ]
+    },
+    "dress-color": {
+        "name": "%s dress",
+        "description": "A female speaker is wearing a %f dress",
+        "variants": [
+            "red",
+            "orange",
+            "yellow",
+            "green",
+            "blue",
+            "purple",
+            "pink",
+            "black",
+            "white",
+            "brown",
+            "patterned",
+            "solid-color",
+            "floral",
+            "short",
+            "long"
+        ],
+        "difficulty": "medium",
+        "always-repeatable": true,
+        "icons": [
+            "red-circle",
+            "orange-circle",
+            "yellow-circle",
+            "green-circle",
+            "blue-circle",
+            "purple-circle",
+            "pink-heart",
+            "black-circle",
+            "white-circle",
+            "brown-circle",
+            "dress",
+            "dress",
+            "blossom",
+            "dress",
+            "dress"
+        ]
+    },
+    "church-shirt-easy": {
+        "name": "%s shirt",
+        "description": "A male speaker is wearing a %f shirt",
+        "variants": [
+            "white",
+            "non-white"
+        ],
+        "difficulty": "easy",
+        "always-repeatable": false,
+        "icons": [
+            "white-circle",
+            "t-shirt"
+        ]
+    },
+    "church-shirt-medium": {
+        "name": "%s shirt",
+        "description": "A male speaker is wearing a %f shirt",
+        "variants": [
+            "black",
+            "casual",
+            "formal",
+            "brown",
+            "non-button-downed"
+        ],
+        "difficulty": "medium",
+        "always-repeatable": false,
+        "icons": [
+            "black-circle",
+            "t-shirt",
+            "necktie",
+            "brown-circle",
+            "t-shirt"
+        ]
+    },
+    "wearing-glasses": {
+        "name": "Wearing glasses",
+        "description": "The speaker is wearing glasses",
+        "variants": [],
+        "difficulty": "easy",
+        "always-repeatable": false,
+        "icons": [
+            "glasses"
+        ]
+    },
+    "wearing-jewelry": {
+        "name": "Wearing %f",
+        "description": "The speaker is wearing a %f",
+        "variants": [
+            "bracelet",
+            "necklace",
+            "bow",
+            "bowtie"
+        ],
+        "difficulty": "medium",
+        "always-repeatable": false,
+        "icons": [
+            "prayer-beads",
+            "prayer-beads",
+            "ribbon",
+            "ribbon"
+        ]
+    },
+    "wearing-jeans": {
+        "name": "Wearing jeans",
+        "description": "The speaker is wearing jeans",
+        "variants": [],
+        "difficulty": "easy",
+        "always-repeatable": false,
+        "icons": [
+            "jeans"
+        ]
+    },
+    "female-wearing-jeans": {
+        "name": "Female wearing jeans",
+        "description": "A female speaker is wearing jeans",
+        "variants": [],
+        "difficulty": "hard",
+        "always-repeatable": false,
+        "icons": [
+            "jeans"
+        ]
+    },
+    "testimony-topic": {
+        "name": "Testimony topic: %s",
+        "description": "The speaker talks about %f",
+        "variants": [
+            "atonement",
+            "repentance",
+            "faith",
+            "christ",
+            "joseph smith",
+            "the prophet",
+            "love",
+            "fasting",
+            "tithing",
+            "blessings",
+            "miracles",
+            "angels",
+            "missionary work",
+            "ministering",
+            "service"
+        ],
+        "difficulty": "easy",
+        "always-repeatable": true,
+        "icons": [
+            "latin-cross",
+            "folded-hands",
+            "folded-hands",
+            "latin-cross",
+            "open-book",
+            "speaking-head",
+            "red-heart",
+            "fork-and-knife-with-plate",
+            "money-bag",
+            "wrapped-gift",
+            "sparkles",
+            "baby-angel",
+            "globe-showing-americas",
+            "people-hugging",
+            "handshake"
+        ]
+    },
+    "general-citation": {
+        "name": "%s cited",
+        "description": "The speaker cites the/a %f",
+        "variants": [
+            "modern prophet/apostle",
+            "ancient prophet",
+            "scriptures",
+            "general conference",
+            "ward leader",
+            "previous speaker"
+        ],
+        "difficulty": "easy",
+        "always-repeatable": true,
+        "icons": [
+            "speaking-head",
+            "scroll",
+            "open-book",
+            "studio-microphone",
+            "church",
+            "microphone"
+        ]
+    },
+    "scripture-citation": {
+        "name": "%s cited",
+        "description": "The speaker cites the %s",
+        "variants": [
+            "book of mormon",
+            "new testament",
+            "old testament",
+            "doctrine and covenants",
+            "pearl of great price",
+            "last general conference"
+        ],
+        "difficulty": "medium",
+        "always-repeatable": true,
+        "icons": [
+            "blue-book",
+            "green-book",
+            "closed-book",
+            "notebook",
+            "orange-book",
+            "studio-microphone"
+        ]
+    },
+    "interruptions": {
+        "name": "Interruption: %s",
+        "description": "This is an interruption to the meeting",
+        "variants": [
+            "phone rings",
+            "coughing fit",
+            "annoying insect"
+        ],
+        "difficulty": "hard",
+        "always-repeatable": false,
+        "icons": [
+            "mobile-phone",
+            "face-with-medical-mask",
+            "mosquito"
+        ]
+    },
+    "interruptions-children": {
+        "name": "Interruption: %s",
+        "description": "This is an interruption to the meeting",
+        "variants": [
+            "child cries",
+            "wandering children"
+        ],
+        "difficulty": "medium",
+        "always-repeatable": false,
+        "icons": [
+            "crying-face",
+            "children-crossing"
+        ]
+    },
+    "speaker-gender": {
+        "name": "%s speaker",
+        "description": "The speaker is a %f",
+        "variants": [
+            "male",
+            "female"
+        ],
+        "difficulty": "easy",
+        "always-repeatable": false,
+        "icons": [
+            "male-sign",
+            "female-sign"
+        ]
+    },
+    "speaker-age": {
+        "name": "%s speaker",
+        "description": "The speaker is a %f",
+        "variants": [
+            "child",
+            "youth",
+            "young single adult",
+            "adult",
+            "elderly"
+        ],
+        "difficulty": "medium",
+        "always-repeatable": false,
+        "icons": [
+            "child",
+            "student",
+            "person",
+            "person",
+            "older-person"
+        ]
+    },
+    "speaker-group": {
+        "name": "%s speaker",
+        "description": "The speaker is a(n) %f",
+        "variants": [
+            "primary",
+            "deacon",
+            "teacher",
+            "priest",
+            "builder of faith",
+            "messenger of hope",
+            "gatherer of light",
+            "elder",
+            "high priest",
+            "relief society"
+        ],
+        "difficulty": "hard",
+        "always-repeatable": false,
+        "icons": [
+            "child",
+            "boy",
+            "open-book",
+            "folded-hands",
+            "hammer",
+            "envelope",
+            "glowing-star",
+            "man",
+            "man-white-hair",
+            "woman"
+        ]
+    },
+    "group-speakers": {
+        "name": "%s speakers",
+        "description": "These people come to bear their testimony together",
+        "variants": [
+            "parent and child",
+            "sibling",
+            "grandparent and child",
+            "spouse"
+        ],
+        "difficulty": "hard",
+        "always-repeatable": false,
+        "icons": [
+            "people-hugging",
+            "children-crossing",
+            "people-hugging",
+            "people-hugging"
+        ]
+    },
+    "activity-mentioned": {
+        "name": "Activity: %s",
+        "description": "The speakers mentions this activity",
+        "variants": [
+            "general conference",
+            "youth conference",
+            "campout",
+            "ward activity",
+            "quorum activity",
+            "family home evening",
+            "stake dance"
+        ],
+        "difficulty": "hard",
+        "always-repeatable": false,
+        "icons": [
+            "studio-microphone",
+            "people-hugging",
+            "camping",
+            "party-popper",
+            "handshake",
+            "house",
+            "musical-notes"
+        ]
+    },
+    "service": {
+        "name": "Service: %s",
+        "description": "This form of service is given during the meeting",
+        "variants": [
+            "Help up the stairs",
+            "Help to bear testimony"
+        ],
+        "difficulty": "medium",
+        "always-repeatable": false,
+        "icons": [
+            "handshake",
+            "microphone"
+        ]
+    },
+    "free": {
+        "name": "Free Space",
+        "description": "Free space, nothing required to check this one off",
+        "variants": [],
+        "difficulty": "easy",
+        "always-repeatable": false,
+        "icons": [
+            "white-flag"
+        ]
+    },
+    "bear-your-own": {
+        "name": "Bear your testimony",
+        "description": "Bear your testimony",
+        "variants": [],
+        "difficulty": "hard",
+        "always-repeatable": false,
+        "icons": [
+            "love-you-gesture"
+        ]
+    }
+}

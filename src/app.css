@@ -47,3 +47,14 @@ footer {
     padding-top: 15px;
 }
 
+/* Bingo owns the entire viewport while a game is being played. */
+.body:has(#bingo-page) > header,
+.body:has(#bingo-page) > footer {
+    display: none;
+}
+
+.body:has(#bingo-page) {
+    height: 100dvh;
+    overflow: hidden;
+}
+

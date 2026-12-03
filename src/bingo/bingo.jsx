@@ -35,6 +35,8 @@ export function Bingo(properties) {
   const [tileError, setTileError] = React.useState("");
   const [readyBoard, setReadyBoard] = React.useState("");
   const [focusHidden, setFocusHidden] = React.useState(false);
+  const [menuOpen, setMenuOpen] = React.useState(false);
+  const [scoreDrawerOpen, setScoreDrawerOpen] = React.useState(false);
   const boardKey = JSON.stringify([
     properties.userName,
     properties.gameID,
@@ -194,6 +196,18 @@ export function Bingo(properties) {
   const boardIsHidden =
     focusMode && readyBoard === boardKey && focusHidden;
 
+  React.useEffect(() => {
+    function closePanels(event) {
+      if (event.key === "Escape") {
+        setMenuOpen(false);
+        setScoreDrawerOpen(false);
+      }
+    }
+
+    window.addEventListener("keydown", closePanels);
+    return () => window.removeEventListener("keydown", closePanels);
+  }, []);
+
   function countFilled(newBoard) {
     let fill = 0;
     for (let i = 0; i < 5; i++) {
@@ -336,7 +350,63 @@ export function Bingo(properties) {
 
   return (
     <main id="bingo-page" className="dark:bg-slate-600">
-    <section id="realtime-updates" className="bg-gray-200 dark:bg-gray-500 dark:text-white">
+    <header className="bingo-toolbar">
+      <button
+        className="hamburger-button"
+        type="button"
+        aria-label="Open game navigation"
+        aria-expanded={menuOpen}
+        onClick={() => setMenuOpen(true)}
+      >
+        <span aria-hidden="true">☰</span>
+        <strong>Bingo</strong>
+      </button>
+
+      <div className="toolbar-score" aria-live="polite">Score: {score}</div>
+
+      <button
+        className="score-button"
+        type="button"
+        onClick={() => setScoreDrawerOpen(true)}
+      >
+        Score
+      </button>
+    </header>
+
+    <button
+      className={`panel-backdrop ${menuOpen || scoreDrawerOpen ? "visible" : ""}`}
+      aria-label="Close game panels"
+      onClick={() => {
+        setMenuOpen(false);
+        setScoreDrawerOpen(false);
+      }}
+    />
+
+    <section
+      id="realtime-updates"
+      className={`${menuOpen ? "menu-open" : ""} ${scoreDrawerOpen ? "score-open" : ""}`}
+      aria-label="Game information"
+    >
+      <div className="drawer-heading">
+        <h2>Game menu</h2>
+        <button
+          type="button"
+          aria-label="Close game menu"
+          onClick={() => {
+            setMenuOpen(false);
+            setScoreDrawerOpen(false);
+          }}
+        >
+          ×
+        </button>
+      </div>
+
+      <nav className="drawer-nav" aria-label="Game navigation">
+        <button type="button" onClick={() => setScoreDrawerOpen(true)}>Scoreboard</button>
+        <button type="button" onClick={() => setMenuOpen(false)}>Game details</button>
+        <button type="button" onClick={() => setMenuOpen(false)}>Players</button>
+      </nav>
+
       <p id="game-id"><b>Game ID:</b> {properties.gameID}</p>
       <p id="game-seed"><b>Seed:</b> {properties.seed}</p>
       <div className="players">
@@ -353,7 +423,7 @@ export function Bingo(properties) {
       <hr/>
       <br/>
       {scoreError && <p role="alert">{scoreError}</p>}
-      <div>
+      <div className="drawer-score-summary">
         <label htmlFor="count">Score</label>
         <input className="bg-white dark:bg-gray-700" type="text" id="count" value={score} readOnly />
         <p id="bingo-count">
